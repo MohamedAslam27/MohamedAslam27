@@ -1,16 +1,16 @@
-## Hi there 👋
+# Mohamed Aslam K — QA Automation Engineer | SDET
 
-<!--
-**MohamedAslam27/MohamedAslam27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Playwright · TypeScript · CI/CD · Cross-Browser Automation
+📍 Trichy, India → Open to USA / UK / Remote roles
 
-Here are some ideas to get you started:
+## 🚀 What I Build
+- End-to-end Playwright automation frameworks (POM architecture)
+- Regression suites with 2,500+ test cases
+- CI/CD integrated test pipelines (Jenkins / GitHub Actions)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+Playwright · TypeScript · Selenium · Postman · Jenkins · GitHub Actions
+
+## 📫 Connect
+LinkedIn: linkedin.com/in/mohamed-aslam-688963242
+Email: mohamedaslam2711@gmail.com
